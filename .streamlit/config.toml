@@ -1,0 +1,45 @@
+[theme]
+base = "light"
+primaryColor = "#7A0F30"
+backgroundColor = "#F4ECEF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#24131A"
+linkColor = "#7A0F30"
+borderColor = "#E6D8DE"
+codeBackgroundColor = "#FAF4F6"
+
+# Warna semantik untuk badge & carta
+redColor = "#D32F2F"
+orangeColor = "#F58234"
+yellowColor = "#D99B00"
+greenColor = "#2E8B3D"
+blueColor = "#2563EB"
+violetColor = "#7E3AF2"
+grayColor = "#7B7176"
+
+# Palet carta (selaras dengan rekaan dashboard UTM)
+chartCategoricalColors = ["#7A0F30", "#F58234", "#9C4FB5", "#2E8B3D", "#2563EB", "#B8B0B5"]
+
+# Warna header dataframe
+dataframeBorderColor = "#E8DCE1"
+dataframeHeaderBackgroundColor = "#7A0F30"
+dataframeHeaderTextColor = "#FFFFFF"
+
+# Font moden (fallback ke sans-serif bila offline)
+font = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+baseFontSize = 14
+linkUnderline = false
+
+baseRadius = "10px"
+buttonRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = false
+
+[theme.sidebar]
+backgroundColor = "#6D0E2B"
+secondaryBackgroundColor = "#8C2242"
+codeBackgroundColor = "#8C2242"
+textColor = "#FFFFFF"
+primaryColor = "#E9B44C"
+borderColor = "#872A46"

@@ -1,0 +1,1770 @@
+{
+  "parcels": {
+    "P001": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0123456789",
+      "arrived": "2026-12-29",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P002": {
+      "name": "Tan Wei Sheng",
+      "phone": "0134445555",
+      "arrived": "2026-12-28",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P003": {
+      "name": "Lim Jia En",
+      "phone": "0123456789",
+      "arrived": "2026-12-27",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P004": {
+      "name": "Ng Kah Yee",
+      "phone": "0145556666",
+      "arrived": "2026-12-28",
+      "status": "Requested",
+      "collected": "2026-12-29"
+    },
+    "P005": {
+      "name": "Siti Nur Aisyah",
+      "phone": "0156667777",
+      "arrived": "2026-12-23",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P006": {
+      "name": "Danish Hakim",
+      "phone": "0123456789",
+      "arrived": "2026-12-24",
+      "status": "Requested",
+      "collected": "2026-12-29"
+    },
+    "P007": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000007",
+      "arrived": "2026-12-27",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P008": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000008",
+      "arrived": "2026-12-29",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P009": {
+      "name": "Farah Izzati",
+      "phone": "0160000009",
+      "arrived": "2026-12-26",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P010": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000010",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P011": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000011",
+      "arrived": "2026-12-29",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P012": {
+      "name": "Farah Izzati",
+      "phone": "0160000012",
+      "arrived": "2026-12-26",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P013": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000013",
+      "arrived": "2026-12-27",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P014": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000014",
+      "arrived": "2026-12-28",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P015": {
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000015",
+      "arrived": "2026-12-27",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P016": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000016",
+      "arrived": "2026-12-29",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P017": {
+      "name": "Arif Hakim",
+      "phone": "0160000017",
+      "arrived": "2026-12-27",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P018": {
+      "name": "Farah Izzati",
+      "phone": "0160000018",
+      "arrived": "2026-12-26",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P019": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000019",
+      "arrived": "2026-12-27",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P020": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000020",
+      "arrived": "2026-12-27",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P021": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000021",
+      "arrived": "2026-12-26",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P022": {
+      "name": "Arif Hakim",
+      "phone": "0160000022",
+      "arrived": "2026-12-27",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P023": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000023",
+      "arrived": "2026-12-29",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P024": {
+      "name": "Farah Izzati",
+      "phone": "0160000024",
+      "arrived": "2026-12-28",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P025": {
+      "name": "Farah Izzati",
+      "phone": "0160000025",
+      "arrived": "2026-12-27",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P026": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000026",
+      "arrived": "2026-12-29",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P027": {
+      "name": "Arif Hakim",
+      "phone": "0160000027",
+      "arrived": "2026-12-29",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P028": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000028",
+      "arrived": "2026-12-21",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P029": {
+      "name": "Arif Hakim",
+      "phone": "0160000029",
+      "arrived": "2026-12-26",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P030": {
+      "name": "Priya Nair",
+      "phone": "0160000030",
+      "arrived": "2026-12-20",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P031": {
+      "name": "Daniel Wong",
+      "phone": "0160000031",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P032": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000032",
+      "arrived": "2026-12-27",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P033": {
+      "name": "Priya Nair",
+      "phone": "0160000033",
+      "arrived": "2026-12-28",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P034": {
+      "name": "Farah Izzati",
+      "phone": "0160000034",
+      "arrived": "2026-12-29",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P035": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000035",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P036": {
+      "name": "Priya Nair",
+      "phone": "0160000036",
+      "arrived": "2026-12-26",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P037": {
+      "name": "Farah Izzati",
+      "phone": "0160000037",
+      "arrived": "2026-12-29",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P038": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000038",
+      "arrived": "2026-12-27",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P039": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000039",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P040": {
+      "name": "Daniel Wong",
+      "phone": "0160000040",
+      "arrived": "2026-12-27",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P041": {
+      "name": "Farah Izzati",
+      "phone": "0160000041",
+      "arrived": "2026-12-29",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P042": {
+      "name": "Farah Izzati",
+      "phone": "0160000042",
+      "arrived": "2026-12-28",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P043": {
+      "name": "Farah Izzati",
+      "phone": "0160000043",
+      "arrived": "2026-12-29",
+      "status": "Requested",
+      "collected": "2026-12-29"
+    },
+    "P044": {
+      "name": "Daniel Wong",
+      "phone": "0160000044",
+      "arrived": "2026-12-27",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P045": {
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000045",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P046": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000046",
+      "arrived": "2026-12-26",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P047": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000047",
+      "arrived": "2026-12-28",
+      "status": "Requested",
+      "collected": "2026-12-29"
+    },
+    "P048": {
+      "name": "Daniel Wong",
+      "phone": "0160000048",
+      "arrived": "2026-12-24",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P049": {
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000049",
+      "arrived": "2026-12-26",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P050": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000050",
+      "arrived": "2026-12-20",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P051": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000051",
+      "arrived": "2026-12-26",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P052": {
+      "name": "Daniel Wong",
+      "phone": "0160000052",
+      "arrived": "2026-12-22",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P053": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000053",
+      "arrived": "2026-12-29",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P054": {
+      "name": "Arif Hakim",
+      "phone": "0160000054",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P055": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000055",
+      "arrived": "2026-12-29",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P056": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000056",
+      "arrived": "2026-12-29",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P057": {
+      "name": "Arif Hakim",
+      "phone": "0160000057",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P058": {
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000058",
+      "arrived": "2026-12-28",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P059": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000059",
+      "arrived": "2026-12-26",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P060": {
+      "name": "Priya Nair",
+      "phone": "0160000060",
+      "arrived": "2026-12-26",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P061": {
+      "name": "Daniel Wong",
+      "phone": "0160000061",
+      "arrived": "2026-12-29",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P062": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000062",
+      "arrived": "2026-12-27",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P063": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000063",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P064": {
+      "name": "Farah Izzati",
+      "phone": "0160000064",
+      "arrived": "2026-12-26",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P065": {
+      "name": "Lim Jia En",
+      "phone": "0160000065",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P066": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000066",
+      "arrived": "2026-12-29",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P067": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000067",
+      "arrived": "2026-12-29",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P068": {
+      "name": "Lim Jia En",
+      "phone": "0160000068",
+      "arrived": "2026-12-26",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P069": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000069",
+      "arrived": "2026-12-29",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P070": {
+      "name": "Priya Nair",
+      "phone": "0160000070",
+      "arrived": "2026-12-26",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P071": {
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000071",
+      "arrived": "2026-12-26",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P072": {
+      "name": "Lim Jia En",
+      "phone": "0160000072",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P073": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000073",
+      "arrived": "2026-12-29",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P074": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000074",
+      "arrived": "2026-12-28",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P075": {
+      "name": "Lim Jia En",
+      "phone": "0160000075",
+      "arrived": "2026-12-29",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P076": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000076",
+      "arrived": "2026-12-28",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P077": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000077",
+      "arrived": "2026-12-26",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P078": {
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000078",
+      "arrived": "2026-12-27",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P079": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000079",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P080": {
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000080",
+      "arrived": "2026-12-29",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P081": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000081",
+      "arrived": "2026-12-29",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P082": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000082",
+      "arrived": "2026-12-27",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P083": {
+      "name": "Lim Jia En",
+      "phone": "0160000083",
+      "arrived": "2026-12-25",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P084": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000084",
+      "arrived": "2026-12-28",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P085": {
+      "name": "Daniel Wong",
+      "phone": "0160000085",
+      "arrived": "2026-12-27",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P086": {
+      "name": "Farah Izzati",
+      "phone": "0160000086",
+      "arrived": "2026-12-29",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P087": {
+      "name": "Lim Jia En",
+      "phone": "0160000087",
+      "arrived": "2026-12-29",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P088": {
+      "name": "Farah Izzati",
+      "phone": "0160000088",
+      "arrived": "2026-12-27",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P089": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000089",
+      "arrived": "2026-12-28",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P090": {
+      "name": "Farah Izzati",
+      "phone": "0160000090",
+      "arrived": "2026-12-29",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P091": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000091",
+      "arrived": "2026-12-27",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P092": {
+      "name": "Lim Jia En",
+      "phone": "0160000092",
+      "arrived": "2026-12-27",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P093": {
+      "name": "Farah Izzati",
+      "phone": "0160000093",
+      "arrived": "2026-12-29",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P094": {
+      "name": "Farah Izzati",
+      "phone": "0160000094",
+      "arrived": "2026-12-27",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P095": {
+      "name": "Farah Izzati",
+      "phone": "0160000095",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P096": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000096",
+      "arrived": "2026-12-29",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P097": {
+      "name": "Arif Hakim",
+      "phone": "0160000097",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P098": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000098",
+      "arrived": "2026-12-26",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P099": {
+      "name": "Lim Jia En",
+      "phone": "0160000099",
+      "arrived": "2026-12-24",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P100": {
+      "name": "Lim Jia En",
+      "phone": "0160000100",
+      "arrived": "2026-12-28",
+      "status": "Requested",
+      "collected": "2026-12-29"
+    },
+    "P101": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000101",
+      "arrived": "2026-12-27",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P102": {
+      "name": "Priya Nair",
+      "phone": "0160000102",
+      "arrived": "2026-12-28",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P103": {
+      "name": "Priya Nair",
+      "phone": "0160000103",
+      "arrived": "2026-12-22",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P104": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000104",
+      "arrived": "2026-12-26",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P105": {
+      "name": "Arif Hakim",
+      "phone": "0160000105",
+      "arrived": "2026-12-28",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P106": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000106",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P107": {
+      "name": "Priya Nair",
+      "phone": "0160000107",
+      "arrived": "2026-12-29",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P108": {
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000108",
+      "arrived": "2026-12-26",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P109": {
+      "name": "Farah Izzati",
+      "phone": "0160000109",
+      "arrived": "2026-12-29",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P110": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000110",
+      "arrived": "2026-12-23",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P111": {
+      "name": "Lim Jia En",
+      "phone": "0160000111",
+      "arrived": "2026-12-27",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P112": {
+      "name": "Arif Hakim",
+      "phone": "0160000112",
+      "arrived": "2026-12-27",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P113": {
+      "name": "Priya Nair",
+      "phone": "0160000113",
+      "arrived": "2026-12-24",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P114": {
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000114",
+      "arrived": "2026-12-26",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P115": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000115",
+      "arrived": "2026-12-28",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P116": {
+      "name": "Arif Hakim",
+      "phone": "0160000116",
+      "arrived": "2026-12-27",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P117": {
+      "name": "Arif Hakim",
+      "phone": "0160000117",
+      "arrived": "2026-12-29",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P118": {
+      "name": "Farah Izzati",
+      "phone": "0160000118",
+      "arrived": "2026-12-26",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P119": {
+      "name": "Arif Hakim",
+      "phone": "0160000119",
+      "arrived": "2026-12-27",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P120": {
+      "name": "Farah Izzati",
+      "phone": "0160000120",
+      "arrived": "2026-12-26",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P121": {
+      "name": "Priya Nair",
+      "phone": "0160000121",
+      "arrived": "2026-12-28",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P122": {
+      "name": "Priya Nair",
+      "phone": "0160000122",
+      "arrived": "2026-12-29",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P123": {
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000123",
+      "arrived": "2026-12-26",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P124": {
+      "name": "Arif Hakim",
+      "phone": "0160000124",
+      "arrived": "2026-12-26",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P125": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000125",
+      "arrived": "2026-12-28",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P126": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000126",
+      "arrived": "2026-12-27",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P127": {
+      "name": "Tan Wei Sheng",
+      "phone": "0160000127",
+      "arrived": "2026-12-28",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P128": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000128",
+      "arrived": "2026-12-29",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P129": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000129",
+      "arrived": "2026-12-29",
+      "status": "Requested",
+      "collected": "2026-12-29"
+    },
+    "P130": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000130",
+      "arrived": "2026-12-26",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P131": {
+      "name": "Lim Jia En",
+      "phone": "0160000131",
+      "arrived": "2026-12-29",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P132": {
+      "name": "Priya Nair",
+      "phone": "0160000132",
+      "arrived": "2026-12-26",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P133": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000133",
+      "arrived": "2026-12-29",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P134": {
+      "name": "Farah Izzati",
+      "phone": "0160000134",
+      "arrived": "2026-12-27",
+      "status": "Requested",
+      "collected": "2026-12-29"
+    },
+    "P135": {
+      "name": "Daniel Wong",
+      "phone": "0160000135",
+      "arrived": "2026-12-26",
+      "status": "Out for Delivery",
+      "collected": "2026-12-29"
+    },
+    "P136": {
+      "name": "Lim Jia En",
+      "phone": "0160000136",
+      "arrived": "2026-12-26",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P137": {
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000137",
+      "arrived": "2026-12-26",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P138": {
+      "name": "Daniel Wong",
+      "phone": "0160000138",
+      "arrived": "2026-12-27",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P139": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000139",
+      "arrived": "2026-12-27",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P140": {
+      "name": "Farah Izzati",
+      "phone": "0160000140",
+      "arrived": "2026-12-28",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P141": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000141",
+      "arrived": "2026-12-28",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P142": {
+      "name": "Ng Kah Yee",
+      "phone": "0160000142",
+      "arrived": "2026-12-26",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P143": {
+      "name": "Arif Hakim",
+      "phone": "0160000143",
+      "arrived": "2026-12-26",
+      "status": "Collected",
+      "collected": "2026-12-29"
+    },
+    "P144": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000144",
+      "arrived": "2026-12-26",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P145": {
+      "name": "Priya Nair",
+      "phone": "0160000145",
+      "arrived": "2026-12-21",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P146": {
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000146",
+      "arrived": "2026-12-26",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P147": {
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000147",
+      "arrived": "2026-12-26",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    },
+    "P148": {
+      "name": "Daniel Wong",
+      "phone": "0160000148",
+      "arrived": "2026-12-26",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P149": {
+      "name": "Daniel Wong",
+      "phone": "0160000149",
+      "arrived": "2026-12-27",
+      "status": "Pending Collection",
+      "collected": null
+    },
+    "P150": {
+      "name": "Priya Nair",
+      "phone": "0160000150",
+      "arrived": "2026-12-26",
+      "status": "Delivered",
+      "collected": "2026-12-29"
+    }
+  },
+  "requests": {
+    "R001": {
+      "parcels": [
+        "P001"
+      ],
+      "name": "Aina Binti Ahmad",
+      "phone": "0123456789",
+      "college": "KTDI",
+      "room": "MA1-204",
+      "delivery_fee": 2.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R002": {
+      "parcels": [
+        "P002"
+      ],
+      "name": "Tan Wei Sheng",
+      "phone": "0134445555",
+      "college": "KTF",
+      "room": "MA1-204",
+      "delivery_fee": 2.5,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R003": {
+      "parcels": [
+        "P004"
+      ],
+      "name": "Ng Kah Yee",
+      "phone": "0145556666",
+      "college": "KTC",
+      "room": "MA1-204",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Pending Assignment",
+      "rider": null,
+      "date": "2026-12-29"
+    },
+    "R004": {
+      "parcels": [
+        "P014"
+      ],
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000014",
+      "college": "KTC",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R005": {
+      "parcels": [
+        "P017"
+      ],
+      "name": "Arif Hakim",
+      "phone": "0160000017",
+      "college": "KRP",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R006": {
+      "parcels": [
+        "P019"
+      ],
+      "name": "Tan Wei Sheng",
+      "phone": "0160000019",
+      "college": "KTC",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R007": {
+      "parcels": [
+        "P020"
+      ],
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000020",
+      "college": "KTR",
+      "room": "Block Demo",
+      "delivery_fee": 4.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R008": {
+      "parcels": [
+        "P023"
+      ],
+      "name": "Ng Kah Yee",
+      "phone": "0160000023",
+      "college": "KTC",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R009": {
+      "parcels": [
+        "P024"
+      ],
+      "name": "Farah Izzati",
+      "phone": "0160000024",
+      "college": "KTF",
+      "room": "Block Demo",
+      "delivery_fee": 2.5,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R010": {
+      "parcels": [
+        "P032"
+      ],
+      "name": "Ng Kah Yee",
+      "phone": "0160000032",
+      "college": "KRP",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R011": {
+      "parcels": [
+        "P036"
+      ],
+      "name": "Priya Nair",
+      "phone": "0160000036",
+      "college": "KTF",
+      "room": "Block Demo",
+      "delivery_fee": 2.5,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R012": {
+      "parcels": [
+        "P038"
+      ],
+      "name": "Tan Wei Sheng",
+      "phone": "0160000038",
+      "college": "KRP",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R013": {
+      "parcels": [
+        "P041"
+      ],
+      "name": "Farah Izzati",
+      "phone": "0160000041",
+      "college": "KRP",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R014": {
+      "parcels": [
+        "P042"
+      ],
+      "name": "Farah Izzati",
+      "phone": "0160000042",
+      "college": "KTF",
+      "room": "Block Demo",
+      "delivery_fee": 2.5,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R015": {
+      "parcels": [
+        "P043"
+      ],
+      "name": "Farah Izzati",
+      "phone": "0160000043",
+      "college": "KTC",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Pending Assignment",
+      "rider": null,
+      "date": "2026-12-29"
+    },
+    "R016": {
+      "parcels": [
+        "P047"
+      ],
+      "name": "Tan Wei Sheng",
+      "phone": "0160000047",
+      "college": "KTDI",
+      "room": "Block Demo",
+      "delivery_fee": 2.0,
+      "storage_fee": 0.0,
+      "status": "Pending Assignment",
+      "rider": null,
+      "date": "2026-12-29"
+    },
+    "R017": {
+      "parcels": [
+        "P051"
+      ],
+      "name": "Ng Kah Yee",
+      "phone": "0160000051",
+      "college": "KTR",
+      "room": "Block Demo",
+      "delivery_fee": 4.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R018": {
+      "parcels": [
+        "P058"
+      ],
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000058",
+      "college": "KTC",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R019": {
+      "parcels": [
+        "P059"
+      ],
+      "name": "Ng Kah Yee",
+      "phone": "0160000059",
+      "college": "KTDI",
+      "room": "Block Demo",
+      "delivery_fee": 2.0,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R020": {
+      "parcels": [
+        "P061"
+      ],
+      "name": "Daniel Wong",
+      "phone": "0160000061",
+      "college": "KTC",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R021": {
+      "parcels": [
+        "P067"
+      ],
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000067",
+      "college": "KTR",
+      "room": "Block Demo",
+      "delivery_fee": 4.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R022": {
+      "parcels": [
+        "P069"
+      ],
+      "name": "Ng Kah Yee",
+      "phone": "0160000069",
+      "college": "KTDI",
+      "room": "Block Demo",
+      "delivery_fee": 2.0,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R023": {
+      "parcels": [
+        "P073"
+      ],
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000073",
+      "college": "KRP",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R024": {
+      "parcels": [
+        "P074"
+      ],
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000074",
+      "college": "KTDI",
+      "room": "Block Demo",
+      "delivery_fee": 2.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R025": {
+      "parcels": [
+        "P077"
+      ],
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000077",
+      "college": "KTC",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R026": {
+      "parcels": [
+        "P085"
+      ],
+      "name": "Daniel Wong",
+      "phone": "0160000085",
+      "college": "KTC",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R027": {
+      "parcels": [
+        "P089"
+      ],
+      "name": "Ng Kah Yee",
+      "phone": "0160000089",
+      "college": "KTC",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R028": {
+      "parcels": [
+        "P091"
+      ],
+      "name": "Tan Wei Sheng",
+      "phone": "0160000091",
+      "college": "KTDI",
+      "room": "Block Demo",
+      "delivery_fee": 2.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R029": {
+      "parcels": [
+        "P092"
+      ],
+      "name": "Lim Jia En",
+      "phone": "0160000092",
+      "college": "KTDI",
+      "room": "Block Demo",
+      "delivery_fee": 2.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R030": {
+      "parcels": [
+        "P093"
+      ],
+      "name": "Farah Izzati",
+      "phone": "0160000093",
+      "college": "KTDI",
+      "room": "Block Demo",
+      "delivery_fee": 2.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R031": {
+      "parcels": [
+        "P100"
+      ],
+      "name": "Lim Jia En",
+      "phone": "0160000100",
+      "college": "KRP",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Pending Assignment",
+      "rider": null,
+      "date": "2026-12-29"
+    },
+    "R032": {
+      "parcels": [
+        "P102"
+      ],
+      "name": "Priya Nair",
+      "phone": "0160000102",
+      "college": "KTDI",
+      "room": "Block Demo",
+      "delivery_fee": 2.0,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R033": {
+      "parcels": [
+        "P111"
+      ],
+      "name": "Lim Jia En",
+      "phone": "0160000111",
+      "college": "KTDI",
+      "room": "Block Demo",
+      "delivery_fee": 2.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R034": {
+      "parcels": [
+        "P112"
+      ],
+      "name": "Arif Hakim",
+      "phone": "0160000112",
+      "college": "KTF",
+      "room": "Block Demo",
+      "delivery_fee": 2.5,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R035": {
+      "parcels": [
+        "P117"
+      ],
+      "name": "Arif Hakim",
+      "phone": "0160000117",
+      "college": "KTC",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R036": {
+      "parcels": [
+        "P121"
+      ],
+      "name": "Priya Nair",
+      "phone": "0160000121",
+      "college": "KTC",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R037": {
+      "parcels": [
+        "P127"
+      ],
+      "name": "Tan Wei Sheng",
+      "phone": "0160000127",
+      "college": "KTC",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R038": {
+      "parcels": [
+        "P129"
+      ],
+      "name": "Ng Kah Yee",
+      "phone": "0160000129",
+      "college": "KTF",
+      "room": "Block Demo",
+      "delivery_fee": 2.5,
+      "storage_fee": 0.0,
+      "status": "Pending Assignment",
+      "rider": null,
+      "date": "2026-12-29"
+    },
+    "R039": {
+      "parcels": [
+        "P130"
+      ],
+      "name": "Ng Kah Yee",
+      "phone": "0160000130",
+      "college": "KTF",
+      "room": "Block Demo",
+      "delivery_fee": 2.5,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R040": {
+      "parcels": [
+        "P131"
+      ],
+      "name": "Lim Jia En",
+      "phone": "0160000131",
+      "college": "KRP",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R041": {
+      "parcels": [
+        "P133"
+      ],
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000133",
+      "college": "KTF",
+      "room": "Block Demo",
+      "delivery_fee": 2.5,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R042": {
+      "parcels": [
+        "P134"
+      ],
+      "name": "Farah Izzati",
+      "phone": "0160000134",
+      "college": "KTR",
+      "room": "Block Demo",
+      "delivery_fee": 4.0,
+      "storage_fee": 0.0,
+      "status": "Pending Assignment",
+      "rider": null,
+      "date": "2026-12-29"
+    },
+    "R043": {
+      "parcels": [
+        "P135"
+      ],
+      "name": "Daniel Wong",
+      "phone": "0160000135",
+      "college": "KRP",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Out for Delivery",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R044": {
+      "parcels": [
+        "P136"
+      ],
+      "name": "Lim Jia En",
+      "phone": "0160000136",
+      "college": "KTF",
+      "room": "Block Demo",
+      "delivery_fee": 2.5,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R045": {
+      "parcels": [
+        "P137"
+      ],
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000137",
+      "college": "KTC",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R046": {
+      "parcels": [
+        "P146"
+      ],
+      "name": "Aina Binti Ahmad",
+      "phone": "0160000146",
+      "college": "KTF",
+      "room": "Block Demo",
+      "delivery_fee": 2.5,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0122222222",
+      "date": "2026-12-29"
+    },
+    "R047": {
+      "parcels": [
+        "P147"
+      ],
+      "name": "Siti Nur Aisyah",
+      "phone": "0160000147",
+      "college": "KTC",
+      "room": "Block Demo",
+      "delivery_fee": 3.0,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R048": {
+      "parcels": [
+        "P150"
+      ],
+      "name": "Priya Nair",
+      "phone": "0160000150",
+      "college": "KTR",
+      "room": "Block Demo",
+      "delivery_fee": 4.0,
+      "storage_fee": 0.0,
+      "status": "Delivered",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    },
+    "R049": {
+      "parcels": [
+        "P006"
+      ],
+      "name": "Aina Binti Ahmad",
+      "phone": "0123456789",
+      "college": "KTDI",
+      "room": "M01-204",
+      "delivery_fee": 2.0,
+      "storage_fee": 2.0,
+      "status": "Assigned",
+      "rider": "0111111111",
+      "date": "2026-12-29"
+    }
+  },
+  "riders": {
+    "0111111111": {
+      "name": "Hakim",
+      "blacklisted": false
+    },
+    "0122222222": {
+      "name": "Siti",
+      "blacklisted": false
+    }
+  },
+  "reports": {
+    "REP001": {
+      "request": "R001",
+      "problem": "Kotak sedikit kemek di penjuru, barang dalam masih elok.",
+      "status": "Open"
+    },
+    "REP002": {
+      "request": "R002",
+      "problem": "Rider lewat 15 minit sebab hujan lebat di kawasan KTF.",
+      "status": "Resolved"
+    }
+  },
+  "settings": {
+    "rate_per_unit": 1.0,
+    "free_days": 3,
+    "storage_per_day": 1.0,
+    "rider_share": 0.8
+  }
+}
